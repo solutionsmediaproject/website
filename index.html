@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Solutions Media Project</title>
+<meta name="description" content="People are far more likely to engage in civic life when they can see a future worth fighting for. The Solutions Media Project aims to bring stories about solutions that work into mainstream media.">
+<link rel="canonical" href="https://solutionsmediaproject.org/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://solutionsmediaproject.org/">
+<meta property="og:title" content="The Solutions Media Project">
+<meta property="og:description" content="What if entertainment and news media gave Americans a shared, hopeful vision for solving our biggest problems?">
+<meta property="og:image" content="https://solutionsmediaproject.org/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Outfit:wght@400;500;600;700;800&display=swap');
+.smp:not(:has(:is(#solutions,#healthcare-stories,#the-plan):target)) .foot{display:none}
+.smp:has(:is(#solutions,#healthcare-stories,#the-plan):target) .homecredits{display:none}
+.smp .homecredits{font-size:14px;margin-top:22px}
+.smp{isolation:isolate;text-align:left;position:relative}
+:where(.smp) :where(p,h1,h2,h3,li,summary,a,span,div,label,button){color:inherit;font-family:inherit;letter-spacing:normal;text-transform:none}
+:where(.smp) p{margin:1em 0;font-size:inherit;line-height:inherit}
+.smp .button{color:white}
+.smp .links a{color:inherit}
+.smp .smp-page{display:none}
+.smp .smp-home{display:block}
+.smp:has(:is(#solutions,#healthcare-stories,#the-plan):target) .smp-home{display:none}
+.smp .smp-page:target,.smp .smp-page:has(#healthcare-stories:target){display:block}
+.smp .smp-page{scroll-margin-top:100px}
+#top.smp {
+
+&{--paper:#f7f5ef;--ink:#151515;--orange:#ff7100;--cyan:#00cde8}*{box-sizing:border-box}&{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Arial,Helvetica,sans-serif}h1,h2,h3,.brand,.num{font-family:Impact,'Arial Narrow','Helvetica Neue Condensed', 'Arial Black',sans-serif;font-weight:900;line-height:1.04;letter-spacing:-.035em;margin:0}h1{font-size:clamp(43px,5.3vw,91px)}h2{font-size:clamp(40px,5.5vw,84px)}h3{font-size:clamp(25px,2.6vw,39px)}p{max-width:65ch}a{color:inherit}.mast{display:flex;justify-content:space-between;align-items:center;padding:24px 5%;gap:25px;border-bottom:1px solid #ddd} .brand{display:flex;align-items:center;gap:14px;font-size:25px;text-decoration:none;line-height:1}.slash{width:12px;height:52px;background:var(--orange);transform:skew(-17deg)}.links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;font-weight:bold}.links a{text-decoration:none}.links a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:55% 45%;min-height: min(740px,85vh)}.hero-copy{padding:7% 7% 7% 9%;align-self:center}.hero img{width:100%;height:100%;object-fit:cover;min-height:460px}.highlight{background:var(--orange);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .06em}.button{display:inline-block;background:var(--ink);color:white;padding:14px 23px;text-decoration:none;font-size:15px;font-weight:bold;border:0;cursor:pointer;margin-top:25px}.section{padding:90px 6%;scroll-margin-top:20px}.wrap{max-width:1320px;margin:auto}.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:bold;margin-bottom:24px}.lead{font-size:clamp(20px,2vw,28px);line-height:1.45;margin-top:0}.cyan{background:var(--cyan)}.dark{background:var(--ink);color:var(--paper)}.orange{background:var(--orange)}.cards,.steps,.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}.card img{width:100%;height:250px;object-fit:cover;display:block;margin-bottom:20px}.card p,.steps p,.formats p{font-size:17px}.card details{border-top:1px solid #aaa;padding-top:12px}summary{cursor:pointer;font-weight:bold}.formats .item,.steps .item{border-top:1px solid #999;padding-top:20px}.formats h3{color:var(--cyan)}.num{font-size:52px;color:#d44b00;display:block;margin-bottom:15px}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:40px}.flow div{border-top:5px solid var(--cyan);padding-top:16px;font-weight:bold}.flow span{display:block;font-size:13px;color:#555;margin-bottom:10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{display:block;font-weight:bold;font-size:15px}input,textarea,select{width:100%;padding:12px;font:inherit;border:1px solid #aaa;background:white;margin-top:5px}fieldset{border:1px solid #aaa;margin:18px 0;padding:15px}fieldset label{font-weight:normal}input[type=checkbox]{width:auto;margin-right:8px}.foot{padding:35px 6%;font-size:14px;border-top:1px solid #aaa}.note{font-size:14px;color:#555}.dark .note{color:#ccc}@media(max-width:800px){.mast{align-items:flex-start;flex-direction:column}.links{gap:13px}.hero,.split{grid-template-columns:1fr}.hero-copy{padding:45px 6%}.hero img{height:340px;min-height:0}.section{padding:55px 6%}.cards,.steps,.formats{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.lead{margin-top:25px}.card img{height:240px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.mast{position:sticky;top:0;z-index:10;background:var(--paper);padding-block:12px}
+.mast .links{margin-left:auto}
+.mast .button{margin:0;white-space:nowrap}
+.button:hover{background:#333}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a44600;outline-offset:4px}
+.section,#top{scroll-margin-top:105px}
+.rule{border-top:1px solid #ccc}
+.coalition{background:#eae7df}
+.coalition strong{display:block;margin-top:28px}
+.card img{aspect-ratio:16/10;height:auto}
+.storytelling{margin-top:55px}
+.storytelling .eyebrow{color:var(--cyan)}
+.storytelling h3{font-size:clamp(32px,4vw,57px)}
+.formats h4{font-size:clamp(21px,2.4vw,30px);color:var(--cyan);margin:0;line-height:1.15}
+.flow{padding:0;list-style:none}
+.flow li{border-top:5px solid #008a9c;padding-top:16px;font-weight:bold}
+.invite{margin:24px 0;padding-left:0;list-style:none}
+.invite li{border-top:1px solid #15151555;padding:12px 0}
+.skip{position:fixed;top:8px;left:8px;z-index:11;transform:translateY(-150%);margin:0}
+.skip:focus{transform:none}
+@media(max-width:950px){
+ .mast{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center}
+ .mast .links{grid-row:2;grid-column:1/-1;margin:0;column-gap:18px;row-gap:4px}
+ .mast .button{grid-column:2;grid-row:1;padding:9px 12px}
+ .brand{font-size:20px;gap:9px}.slash{height:36px;width:8px}
+ .section,#top{scroll-margin-top:130px}
+}
+@media(max-width:800px){.hero{min-height:auto}.hero img{height:clamp(230px,58vw,390px)}}
+@media(max-width:380px){h1{font-size:38px}h2{font-size:36px}.mast .links{column-gap:12px}}
+
+.links a[aria-current="page"]{text-decoration:underline;text-underline-offset:.35em}
+.questionnaire[open]{background:var(--paper);color:var(--ink);padding:1.25rem}
+.questionnaire summary{list-style:none}
+.questionnaire summary::-webkit-details-marker{display:none}
+.questionnaire[open] summary{margin-top:0}
+.questionnaire input,.questionnaire textarea{min-width:0}
+.questionnaire fieldset,.split>div{min-width:0}
+#about{border-top:1px solid #bdbbb4}
+&{--paper:white;--ink:#101010;--cyan:#00d5ed;--orange:#ff801e}
+&,.button{font-family:Outfit,Arial,sans-serif}
+&{font-size:clamp(18px,1.35vw,21px);line-height:1.5}
+h1,h2,h3,.brand,.num{font-family:Boldonse,Impact,sans-serif;font-weight:400;letter-spacing:-.025em;line-height:1.64;text-wrap:balance}
+.mast{padding:16px 5%;gap:3vw;border-color:#ddd}
+.brand{font-size:15px;line-height:1.55;letter-spacing:0}
+.links{gap:2.2vw;font-size:14px}
+.links a[aria-current=page]{text-decoration:underline solid var(--orange) 3px;text-underline-offset:7px}
+.button{padding:14px 24px;line-height:1.35;font-size:16px}
+.button:hover{background:var(--cyan);color:black}
+.hero{position:relative;display:flex;align-items:center;padding:4vw 0 4vw 51%;min-height:0;border-bottom:1px solid #ddd}
+.hero img{position:absolute;inset:0 auto 0 0;width:49%;height:100%;min-height:0;object-fit:cover;object-position:36% center;clip-path:polygon(0 0,100% 0,calc(100% - 7vw) 100%,0 100%)}
+.hero-copy{padding:0}
+.hero h1{font-size:3.22vw;line-height:1.63}
+.hero h1 span{display:block;width:fit-content}
+.hero h1 span:nth-child(4){background:var(--orange);padding:.12em .27em;margin:.23em 0 .25em -.27em;transform:rotate(-3deg)}
+.hero-copy .button{margin-top:2.2vw}
+.section{padding:clamp(60px,6vw,110px) 6%}
+.split{grid-template-columns:43fr 50fr;gap:7%}
+.split h1,h2{font-size:clamp(28px,3.22vw,55px)}
+h3{font-size:clamp(22px,2vw,34px)}
+.lead{font-size:clamp(21px,1.84vw,30px);line-height:1.38}
+.wrap p:last-child{margin-bottom:0}
+#coalition,.plan-story{background:#f5f5f2}
+#about{background:white!important;border:0}
+#contact{background:var(--cyan)}
+#coalition h2,.plan-story h2,#plan h2{width:fit-content;background:var(--cyan);padding:.2em .36em;transform:rotate(-3deg);margin:.3em 0 .6em}
+.plan-story h2{background:#ffef00}
+#plan h2{background:var(--orange);margin-bottom:1em}
+#possible{background:white;border-bottom:1px solid #ddd}
+#possible h1,.plan-intro h1{display:inline-block;background:var(--cyan);padding:.2em .36em;transform:rotate(-3deg);margin:.25em 0 .6em}
+#possible+.section{padding-top:4vw}
+.cards{display:block}
+.card,.card:nth-child(2){display:grid;grid-template-columns:46% 48%;gap:6%;align-items:center;margin:5vw 0 0}
+.card img{margin:0;height:clamp(370px,37vw,610px);width:100%;object-fit:cover;clip-path:polygon(0 0,100% 0,calc(100% - min(5vw,82px)) 100%,0 100%)}
+.card:nth-child(2) img{grid-area:1/2;height:clamp(260px,24vw,400px);clip-path:polygon(min(3.25vw,54px) 0,100% 0,100% 100%,0 100%)}
+.card:nth-child(2) .card-copy{grid-area:1/1}
+.card h3{font-size:clamp(24px,2.65vw,44px)}
+.card .eyebrow{background:var(--cyan);display:table;padding:5px 10px;letter-spacing:.08em;font-size:14px}
+.card:nth-child(2) .eyebrow{background:var(--orange)}
+.card:nth-child(3) .eyebrow{background:#ffef00}
+.card p,.steps p,.formats p{font-size:inherit}
+.card .note{font-size:15px}
+#healthcare-stories h2{margin-bottom:.6em;color:var(--cyan)}
+#healthcare-stories .wrap>h3{margin-top:2em}
+#healthcare-stories+.coalition{background:white}
+.plan-intro .split>div:last-child>p:first-child{margin-top:0;font-size:1.2em}
+.num{font-size:27px;color:#101010;background:var(--cyan);display:inline-block;padding:0 9px}
+#approach{background:var(--cyan)}
+@media(max-width:950px){
+ .mast{padding:12px 5%;gap:13px}
+ .brand{font-size:13px}.slash{height:39px}
+ .mast .links{justify-content:space-between}
+ .hero-copy .button{font-size:14px;margin-top:16px}
+}
+@media(max-width:800px){
+ .split{grid-template-columns:minmax(0,1fr);gap:26px}
+ .lead{margin-top:0}
+ .split h1,h2{font-size:clamp(23px,5.1vw,37px);max-width:18em}
+ .card,.card:nth-child(2){display:flex;flex-direction:column;gap:24px;align-items:stretch;margin-top:48px}
+ .card img,.card:nth-child(2) img{height:65vw;max-height:420px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+ .card:nth-child(2) img{height:36vw}
+ .card .eyebrow{margin-bottom:12px}
+ #possible+.section{padding-top:36px}
+ .questionnaire[open]{padding:14px}
+ .formgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:670px){
+ .hero{padding:0 0 36px;flex-direction:column-reverse;align-items:stretch}
+ .hero img{position:static;width:100%;height:60vw;object-position:40% 43%;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+ .hero-copy{padding:5vw 0 0 7%;align-self:stretch}
+ .hero h1{font-size:6vw}
+ .mast .links{font-size:clamp(10px,2.8vw,14px);gap:4px}
+ .brand{font-size:12px}
+ .mast .button{font-size:14px}
+ .section{padding-block:48px}
+ .section,#top{scroll-margin-top:102px}
+ .split h1,h2{font-size:clamp(21px,5.8vw,34px)}
+}
+
+.links a{text-decoration:none}
+#coalition .button{color:white}
+.mast{position:sticky;z-index:10;top:0}
+.button{color:white}
+.smp-page p.lead{margin-top:0}
+.smp-page a:not(.button){text-decoration:underline}
+.smp-page .hero-copy a{color:white}
+
+.eyebrow{font-family:Outfit,Arial,sans-serif;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:.075em;transform:none}
+#coalition h2,.plan-story h2{transform:rotate(3deg)}
+}
+
+#top.smp :is(h1,h2,h3,h4,summary,label,legend,li,a:not(.button)){color:inherit!important}
+#top.smp .smp-page{background:white;color:#101010}
+#top.smp .dark{background:#101010;color:white}
+#top.smp .formats h3{color:#00d5ed!important}
+#top.smp :is(input,textarea){color:#101010;background:white}
+#top.smp .questionnaire summary.button{color:white!important}
+#top.smp .questionnaire summary.button:hover{color:#101010!important}
+#top.smp .section,#top.smp .smp-page{scroll-margin-top:112px}
+#top.smp .mast .links a{text-decoration:none}
+#top.smp .mast .links a:hover{text-decoration:underline}
+#top.smp .smp-page .button:hover{color:#101010}
+#top.smp .smp-page .card img{max-width:100%}
+ 
+.card details.story14{padding:0;border:0}
+.card .story14>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box;width:100%;min-height:50px;padding:12px 18px;background:rgba(255,113,0,.18);font-weight:700;cursor:pointer;list-style:none;transition:background .18s}
+.story14>summary::-webkit-details-marker{display:none}
+.card .story14>summary:hover{background:rgba(255,113,0,.33)}
+.story14>summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.story14>summary:after{content:"";flex:none;width:11px;height:11px;border-right:3px solid;border-bottom:3px solid;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.story14[open]>summary:after{transform:translateY(3px) rotate(225deg)}
+.story14:not([open]) .less14,.story14[open] .more14{display:none}
+.card .story14[open]>summary{margin-bottom:18px}
+@media(prefers-reduced-motion:reduce){.story14>summary:after{transition:none}}
+.credits16{margin-top:12px;text-transform:none;letter-spacing:normal;line-height:1.45}.credits16 summary{cursor:pointer;display:list-item;font-size:15px}.credits16 p{font-size:14px;margin:8px 0}.credits16 a{text-decoration:underline}.card .place16{font-size:14px;line-height:1.35;margin:0 0 12px;font-weight:500}.card .place16 a{text-decoration:underline}
+body{margin:0}
+
+/* ---- Contact form (replaces the Squarespace form block) ---- */
+#top.smp #contact{padding-bottom:clamp(60px,6vw,110px)}
+#top.smp .smp-form{max-width:1010px;margin:clamp(36px,4vw,64px) 0 0}
+#top.smp .smp-form .group{border:0;margin:0 0 30px;padding:0;min-width:0}
+#top.smp .smp-form legend{font-weight:600;font-size:20px;padding:0;margin-bottom:12px}
+#top.smp .smp-form label{display:block;font-weight:600;font-size:17px}
+#top.smp .smp-form .req{font-weight:400;opacity:.65;margin-left:.35em}
+#top.smp .smp-form .formgrid.two{grid-template-columns:1fr 1fr;gap:14px}
+#top.smp .smp-form .formgrid.phone{grid-template-columns:2fr 3fr;gap:14px}
+#top.smp #contact .smp-form :is(input[type=text],input[type=email],input[type=tel],select,textarea){display:block;width:100%;margin-top:8px;padding:15px 24px;border:1.5px solid #101010;border-radius:999px;background:transparent;color:#101010;font:inherit;font-size:18px}
+#top.smp #contact .smp-form select[name]{appearance:none;-webkit-appearance:none;font-weight:600;cursor:pointer;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='12' viewBox='0 0 22 12'%3E%3Cpath d='M1 1l10 10L21 1' fill='none' stroke='%23101010' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 22px center}
+#top.smp #contact .smp-form textarea[name]{border-radius:28px;min-height:170px;resize:vertical}
+#top.smp .smp-form ::placeholder{color:#101010;opacity:.55}
+#top.smp .smp-form .checks{display:flex;flex-wrap:wrap;gap:16px 40px}
+#top.smp .smp-form label.check{display:flex;align-items:center;gap:16px;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.01em;cursor:pointer}
+#top.smp .smp-form input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:28px;height:28px;margin:0;border:1.5px solid #101010;border-radius:7px;background:transparent;display:grid;place-content:center;cursor:pointer}
+#top.smp .smp-form input[type=checkbox]::before{content:"";width:7px;height:13px;border:solid white;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg);opacity:0}
+#top.smp .smp-form input[type=checkbox]:checked{background:#101010}
+#top.smp .smp-form input[type=checkbox]:checked::before{opacity:1}
+#top.smp .smp-form :is(input,select,textarea):focus-visible{outline:3px solid #101010;outline-offset:3px}
+#top.smp .smp-form .button{border-radius:999px;text-transform:uppercase;font-weight:700;font-size:18px;padding:22px 54px;margin-top:6px}
+#top.smp .smp-form .button:hover{background:#333;color:white}
+#top.smp .smp-form .button[disabled]{opacity:.6;cursor:wait}
+#top.smp .smp-form .form-status{font-weight:600;min-height:1.5em}
+#top.smp .smp-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#top.smp .form-thanks{max-width:1010px;margin-top:40px;font-size:clamp(21px,1.84vw,30px);line-height:1.38}
+@media(max-width:800px){
+ #top.smp .smp-form .formgrid.two,#top.smp .smp-form .formgrid.phone{grid-template-columns:minmax(0,1fr)}
+ #top.smp .smp-form .checks{gap:14px 28px}
+ #top.smp .smp-form label.check{font-size:15px}
+}
+</style><div class="smp" id="top"><div class="mast"><a class="brand" href="#top"><span class="slash"></span><span>THE SOLUTIONS<br>MEDIA PROJECT</span></a><div class="links" aria-label="Main navigation"><a href="#home">THE PROJECT</a><a href="#solutions">SOLUTIONS EXIST</a><a href="#the-plan">THE PLAN</a><a href="#about">ABOUT</a></div><a class="button" href="#contact">Get involved</a></div><div class="smp-page smp-home" id="home"><div class="hero"><div class="hero-copy"><h1><span>What if entertainment</span> <span>and news media gave</span> <span>Americans a</span> <span>shared, hopeful vision</span> <span>for solving our</span> <span>biggest problems?</span></h1><a class="button" href="#project">Discover the project</a></div><img decoding="async" fetchpriority="high" width="800" height="794" src="images/hero-camera.webp" alt="Close view of a cinema camera in use, with the operator largely obscured"></div>
+<div class="section" id="project"><div class="wrap split">
+  <h2><span class="tape">It’s hard to work towards a future you can’t picture.</span></h2>
+  <div>
+    <p class="lead">The Solutions Media Project starts from a simple premise: people are far more likely to engage in civic life when they can see a future worth fighting for.</p>
+    <p>Today, tens of millions of Americans struggle to picture such a future. Healthcare, housing and education are increasingly unaffordable. Food insecurity remains widespread. Climate change and AI pose challenges on a new scale.</p>
+    <p>These and other serious problems are extensively chronicled across the media landscape; solutions that have actually been shown to work are not.</p>
+    <p>For instance, how many Americans know that healthcare doesn’t have to be such a nightmare? Australia provides universal coverage and spends roughly half as much per person on healthcare as we do in the United States. Australians live longer, on average, and fewer die from conditions that timely care can treat.</p>
+    <p>The stories we tell shape both how we understand the world and what we imagine it could become. And a steady diet of dysfunction makes it hard to believe our governments and institutions could ever work any differently.</p>
+    <p>The Solutions Media Project seeks to change that.</p>
+  </div>
+</div></div>
+<div class="section coalition" id="coalition"><div class="wrap split">
+  <h2><span class="tape">Imagine a coalition of content creators.</span></h2>
+  <div>
+    <p class="lead">What if writers, directors, producers, showrunners, journalists, comedians and independent creators came together around a common purpose — to make successful solutions to our biggest societal challenges part of mainstream culture?</p>
+    <p>What if we committed to telling solutions stories at least some of the time, in our own creative voices, through the very shows our audiences already love?</p>
+    <p>The Solutions Media Project seeks to bring that coalition together, drawing on the media industry’s top creative talent. Instead of launching a new network, we’d build on the relationships we already have with our audiences.</p>
+    <p>Imagine making Australia’s healthcare system the backdrop for a compelling medical drama, a laugh-out-loud sitcom or a touching personal video blog.</p>
+    <p>Granted, it can be harder to tell compelling stories about systems that work than about systems that are broken. But figuring out how to tell a great story where others might not immediately see one is precisely what creative people do.</p>
+    <p><a href="#solutions">Explore the solutions</a> · <a href="#the-plan">Explore the plan</a></p>
+    <strong>Help us build it.</strong>
+    <a class="button" href="#contact">Get involved</a>
+  </div>
+</div></div>
+<div class="section" id="about" style="background:#eae7df"><div class="wrap split"><h2>About the project.</h2><div><p class="lead">The Solutions Media Project is an independent initiative founded by Andy Liebman, an Emmy- and duPont-Columbia Award-winning science television filmmaker, software entrepreneur and volunteer on multiple voter engagement projects.</p><p>Over the years, his mix of experiences led him to a question that’s at the heart of this project: Can compelling stories about solutions to our most pressing problems draw people to a screen and give them a reason to participate in civic life?</p><p>Andy is committed to leading the Solutions Media Project entirely on a volunteer basis.</p><div class="homecredits">THE SOLUTIONS MEDIA PROJECT · Independent initiative</div></div></div></div>
+<div class="section orange" id="contact"><div class="wrap split"><h2><span class="tape">America needs a different story. Help us tell it.</span></h2><div>
+<p class="lead">We’re looking for people who want to explore what media can do to help build a better future.</p>
+<ul class="invite">
+  <li><strong>Do you create media?</strong> Help us discover and tell a new generation of compelling stories.</li>
+  <li><strong>Are you a researcher, educator or institutional leader?</strong> Help us identify successful solutions, develop creative storytelling approaches and evaluate their impact.</li>
+  <li><strong>Are you interested in supporting the initiative?</strong> Help us build the coalition and the research infrastructure behind it.</li>
+</ul><p>Tell us a little about yourself and what interests you.</p></div></div><div class="wrap">
+<form class="smp-form" id="smp-form" method="post" action="APPS_SCRIPT_URL" novalidate>
+  <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="company_url" tabindex="-1" autocomplete="off"></label></div>
+
+  <fieldset class="group">
+    <legend>Name</legend>
+    <div class="formgrid two">
+      <label>First Name <span class="req">(required)</span><input type="text" name="first_name" autocomplete="given-name" required maxlength="100"></label>
+      <label>Last Name <span class="req">(required)</span><input type="text" name="last_name" autocomplete="family-name" required maxlength="100"></label>
+    </div>
+  </fieldset>
+
+  <div class="group">
+    <label>Email <span class="req">(required)</span><input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+  </div>
+
+  <fieldset class="group">
+    <legend>Phone</legend>
+    <div class="formgrid phone">
+      <label>Country
+        <select name="phone_country" id="smp-country">
+          <option data-code="+1" selected>United States</option>
+          <option data-code="+1">Canada</option>
+          <option data-code="+52">Mexico</option>
+          <option data-code="+44">United Kingdom</option>
+          <option data-code="+353">Ireland</option>
+          <option data-code="+34">Spain</option>
+          <option data-code="+351">Portugal</option>
+          <option data-code="+33">France</option>
+          <option data-code="+49">Germany</option>
+          <option data-code="+39">Italy</option>
+          <option data-code="+31">Netherlands</option>
+          <option data-code="+61">Australia</option>
+          <option data-code="+64">New Zealand</option>
+          <option data-code="+">Other</option>
+        </select>
+      </label>
+      <label>Number<input type="tel" name="phone" id="smp-phone" autocomplete="tel" placeholder="+1" maxlength="40"></label>
+    </div>
+  </fieldset>
+
+  <div class="group">
+    <label>Organization<input type="text" name="organization" autocomplete="organization" maxlength="200"></label>
+  </div>
+
+  <div class="group">
+    <label>Professional website<input type="text" name="website" inputmode="url" autocomplete="url" placeholder="https://" maxlength="300"></label>
+  </div>
+
+  <fieldset class="group">
+    <legend>What do you do?</legend>
+    <div class="checks">
+      <label class="check"><input type="checkbox" name="sectors" value="Media and entertainment">Media and entertainment</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Journalism / independent media">Journalism / independent media</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Government and public policy">Government and public policy</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Education">Education</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Social science / academic research">Social science / academic research</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Civic and nonprofit organizations">Civic and nonprofit organizations</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Philanthropy">Philanthropy</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Business">Business</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Student">Student</label>
+      <label class="check"><input type="checkbox" name="sectors" value="Other">Other</label>
+    </div>
+  </fieldset>
+
+  <div class="group">
+    <label>Specific role or other background<input type="text" name="role" placeholder="Writer, showrunner, filmmaker, researcher…" maxlength="300"></label>
+  </div>
+
+  <fieldset class="group">
+    <legend>What interests you?</legend>
+    <div class="checks">
+      <label class="check"><input type="checkbox" name="interests" value="Researching solutions">Researching solutions</label>
+      <label class="check"><input type="checkbox" name="interests" value="Creating content">Creating content</label>
+      <label class="check"><input type="checkbox" name="interests" value="Joining the media coalition">Joining the media coalition</label>
+      <label class="check"><input type="checkbox" name="interests" value="Teaching storytelling">Teaching storytelling</label>
+      <label class="check"><input type="checkbox" name="interests" value="Evaluating impact">Evaluating impact</label>
+      <label class="check"><input type="checkbox" name="interests" value="Institutional partnership">Institutional partnership</label>
+      <label class="check"><input type="checkbox" name="interests" value="Financial support">Financial support</label>
+      <label class="check"><input type="checkbox" name="interests" value="Following the project">Following the project</label>
+    </div>
+  </fieldset>
+
+  <div class="group">
+    <label>Tell us more<textarea name="message" rows="5" maxlength="5000"></textarea></label>
+  </div>
+
+  <fieldset class="group">
+    <legend>Project updates</legend>
+    <div class="checks">
+      <label class="check"><input type="checkbox" name="updates" value="Yes">Keep me informed about the project</label>
+    </div>
+  </fieldset>
+
+  <button class="button" type="submit">Send my responses</button>
+  <p class="form-status" id="smp-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div></div><div class="smp-page smp-solutions" id="solutions"><div class="section cyan" id="possible"><div class="wrap split"><h1><span class="tape">Hope grounded<br>in evidence.</span></h1><p class="lead">Successful solutions to many of our most pressing problems already exist. They have been conceived, implemented and tested in communities across America and around the world. These success stories offer something more powerful than optimism: hope grounded in evidence.</p></div></div>
+<div class="section"><div class="wrap"><div class="eyebrow">Solutions exist</div><p>One of the first jobs of the Solutions Media Project will be to research which solutions have worked, for whom and under what conditions. Here are three possibilities worth exploring.</p><div class="cards"><div class="card"><img loading="lazy" decoding="async" style="object-position:50% 35%" alt="A doctor listens to a patient’s heart with a stethoscope" src="images/healthcare.webp"><div class="card-copy"><div class="eyebrow">Healthcare / Australia</div><h3><span class="tape">What if healthcare just worked?</span></h3><p>Australia provides universal coverage while spending roughly half as much per person on healthcare as the U.S. does. What does that mean for patients who need care?</p>
+<details class="story14"><summary><span class="more14">Explore the story</span><span class="less14">Close the story</span></summary>
+<p>In a 2025 comparison by the Organization for Economic Co-operation and Development (OECD), life expectancy was 83 years in Australia and 78.4 in the United States. For every 100,000 people, Australia recorded 47 deaths from causes that timely, effective treatment could have prevented. The U.S. recorded 95.</p>
+<p>Imagine following two patients who need the same operation — one in Australia and one in the United States. How different would their experiences be? How long does each wait? What does each pay? What happens after they go home?</p>
+<p class="note">OECD Health at a Glance 2025 · <a href="https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/australia_7cad4f74-en.html">Australia</a> and <a href="https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/united-states_3517f35e-en.html">United States</a></p><p><a href="#healthcare-stories">See six ways to tell this story</a></p></details></div></div>
+<div class="card"><img loading="lazy" decoding="async" style="object-position:27% 50%" alt="A worker at an assembly station" src="images/work.webp"><div class="card-copy"><div class="eyebrow">Work and wealth / Spain and Ohio</div><h3><span class="tape">Capitalism by the many.</span></h3><p>With job security and the future of work in question, what if employees also owned the businesses they work for? In Spain, some 70,000 people work in a network of cooperatives called Mondragón that has its own bank and university.</p>
+<details class="story14"><summary><span class="more14">Explore the story</span><span class="less14">Close the story</span></summary>
+<p>Founded in the 1950s, Mondragón now brings together 81 self-governing cooperatives. Each member has one vote. Members help decide how to share the profits and how much more the highest-paid workers can earn than the lowest-paid.</p>
+<p>What can these businesses do together that one company would struggle to do alone? They can help finance a new enterprise, train workers and find jobs for people whose cooperative runs into trouble.</p>
+<p>Inspired by Mondragón, the Evergreen Cooperatives in Cleveland, Ohio, are helping local businesses make the transition to employee ownership.</p>
+<p>Imagine following a group of workers as they become the owners of the company where they’ve worked for years. What happens to their paychecks, their job security, their share of the wealth they create — and their relationship with one another?</p>
+<p class="note"><a href="https://www.mondragon-corporation.com/people/en/our-cooperatives/">Mondragón</a> · <a href="https://www.evgoh.com/">Evergreen Cooperatives</a></p></details></div></div>
+<div class="card"><img loading="lazy" decoding="async" style="object-position:50% 60%" alt="Apartment courtyard" src="images/housing.webp"><div class="card-copy"><div class="eyebrow">Housing / Maryland</div><h3><span class="tape">Public housing people want to live in.</span></h3><p>Could public housing agencies build attractive, financially sustainable developments where people of different incomes live side by side? Montgomery County, Maryland, is putting that idea into practice.</p><details class="story14"><summary><span class="more14">Explore the story</span><span class="less14">Close the story</span></summary><p>At The Laureate, near Maryland’s Shady Grove Metro station, 30% of the 268 apartments are reserved for households that meet income limits. You can’t tell which residents pay market rents and which pay reduced rents simply by looking at their apartments.</p>
+<p>What’s it like to live there, work out together or get to know your neighbors over a barbecue?</p>
+<p>Then there’s the question of how to pay for it all. Montgomery County used bonds to create a fund that lends money for construction. Once long-term financing replaces the construction loan, the fund can lend that money again.</p>
+<p>There’s a story here about what happens when people of very different means share a backyard. And there’s another about how a group of public officials figured out how to spend the same money over and over again.</p>
+<p class="note"><a href="https://www.hocmc.org/about-us/innovations/housing-production-fund/">Montgomery County’s Housing Production Fund</a></p></details></div></div></div></div></div><div class="section dark" id="healthcare-stories"><div class="wrap">
+    <h2><span class="tape">One solution. Many stories.</span></h2>
+    <p class="lead">How do you reach a nation that no longer watches the same things?</p>
+    <p>Fifty years ago, a handful of television networks could get much of America talking about the same show. Today, with millions of choices, one person streams a medical drama, another follows a comedian on TikTok and a third listens to a podcast on the way to work.</p>
+    <p>All that choice has its advantages. But media fragmentation makes it increasingly difficult for Americans to share a common body of knowledge.</p><p><strong>What if we could reach different audiences with the same ideas without asking anyone to change what they watch, read or listen to?</strong></p><p> Give a screenwriter, a comedian and a journalist a chance to explore Australia’s healthcare system and each will find a different story to tell, tailored to their own audience.</p><p>Here’s how that might play out.</p>
+    <h3>Universal healthcare in Australia</h3>
+    <p class="note">Six illustrative concepts for future storytelling.</p>
+    <div class="formats">
+    <div class="item"><h3>Drama</h3><p>A medical series builds suspense around the doctors trying to solve a medical mystery. Think of something like <em>House</em> or <em>The Pitt</em> set in an Australian hospital.</p></div>
+    <div class="item"><h3>Comedy</h3><p>An American visiting Australia tries to make sense of the unfamiliar rules at a clinic.</p></div>
+    <div class="item"><h3>Documentary</h3><p>Follow patients with similar medical needs through two different healthcare systems.</p></div>
+    <div class="item"><h3>News</h3><p>Investigate the economics, achievements and shortcomings of Australia’s healthcare model.</p></div>
+    <div class="item"><h3>Social media</h3><p>An American living abroad shares an ordinary visit to the doctor, including what it cost.</p></div>
+    <div class="item"><h3>Podcast</h3><p>Explore how Australia achieved universal coverage and what other countries might learn from it.</p></div>
+    </div>
+</div></div>
+<div class="section coalition"><div class="wrap split">
+  <div><div class="eyebrow">Normalizing solutions</div><h2><span class="tape">Not every show has to be about a solution.</span></h2></div>
+<div><p class="lead">A solution can simply be part of the world in which an otherwise unrelated story takes place.</p>
+<p>For instance, a sitcom character might mention their child’s tuition-free college. The characters in a romantic comedy might live in an attractive, publicly owned apartment complex. A drama might be set in a successful worker-owned business.</p><p>Seeing a solution as an ordinary part of someone’s life can change our sense of what is possible.</p></div>
+</div></div></div><div class="smp-page smp-the-plan" id="the-plan"><div class="section plan-intro"><div class="wrap split"><div><div class="eyebrow">The Plan</div>
+<h1><span class="tape">From possibility<br>to participation.</span></h1></div><div>
+<p>The ultimate goal of the Solutions Media Project is to expand Americans’ collective sense of what is possible, build a hopeful shared vision of what our institutions could accomplish, and give people a compelling reason to participate in civic life and advocate for solutions that work.</p>
+<p>Imagine a candidate saying, “I want to bring the Australian healthcare model to America.” What if millions of Americans already knew enough about that system to ask, “Which parts? What would they cost? What would change for my family?”</p>
+<p>People could disagree about the answers and still have a shared starting point for the conversation.</p>
+<p>We want to test the hypothesis that encountering stories about a core set of successful solutions across multiple genres, formats and media can change what people expect of public institutions and how willing they are to participate in civic life.</p>
+<p>How will we know if it’s working? We’ll look at what creators make, which solutions audiences come to recognize, what people begin to expect of their institutions and whether they act on those expectations.</p>
+</div></div></div>
+<div class="section rule plan-story"><div class="wrap split">
+  <h2><span class="tape">Who says success makes for a bad story?</span></h2>
+  <div><p class="lead">Storytellers have good reason to gravitate toward what’s broken and dysfunctional. The dramatic or humorous possibilities are immediately apparent, and there’s a long and successful tradition of turning those possibilities into great entertainment.</p><p>Stories about things that work, on the other hand, sound downright boring.</p>
+<p class="lead"><strong>Where’s the villain? Where’s the conflict?</strong></p>
+<p>But behind every project or institution that functions well are stories about the struggle to make it work and keep it working.</p>
+<p>How many obstacles must be overcome? How many entrenched interests need to be challenged? How many skeptics must be persuaded? How many failures are endured along the way?</p>
+<p>Think of <em>Apollo 13</em>, <em>Hidden Figures</em>, <em>Erin Brockovich</em> or <em>Moneyball</em>.</p>
+  <p>Knowing that the astronauts aboard Apollo 13 made it home safely hardly diminished the suspense of watching people figure out how to get them there.</p>
+  <p>Success that is hard-won — fought for, tested and earned — can be every bit as dramatic, funny and compelling as failure.</p>
+  <p>Conflict doesn’t have to pit one person against another. <strong>It can be about people against problems.</strong></p></div>
+</div></div>
+<div class="section rule" id="plan"><div class="wrap"><h2><span class="tape">A plan to make it happen.</span></h2><p>The Solutions Media Project proposes to harness the creative talent and reach of the media industry through a six-step plan:</p><div class="steps"><div class="item"><span class=num>01</span><h3>Research</h3><p>Research and verify successful, implemented solutions that could measurably improve Americans’ lives.</p></div><div class="item"><span class=num>02</span><h3>Curate</h3><p>Identify those with the greatest potential for broader adoption and public resonance.</p></div><div class="item"><span class=num>03</span><h3>Mobilize</h3><p>Build a coalition of leading content creators across entertainment, news and social media who commit to telling solutions stories at least some of the time — bringing the same underlying ideas to different audiences through different genres and formats until they become part of the broader cultural conversation.</p></div><div class="item"><span class=num>04</span><h3>Teach</h3><p>Develop and teach the craft of making solutions stories compelling and entertaining.</p></div><div class="item"><span class=num>05</span><h3>Create</h3><p>Produce pilot content that provides concrete models for solutions storytelling.</p></div><div class="item"><span class=num>06</span><h3>Evaluate</h3><p>Evaluate the impact of these stories on audiences’ perceptions of what is possible, their expectations of public institutions and their willingness to engage in civic life. Refine our approach accordingly.</p></div></div></div></div>
+
+
+<div class="section rule" id="approach"><div class="wrap">
+  
+  <div class="split"><h2><span class="tape">Harnessing the audiences that already exist.</span></h2>
+  <div><p class="lead">The Solutions Media Project has no plans to launch a new media network or produce vast amounts of programming of its own.</p><p>The idea is to reach people through the media they already choose to consume, whatever their interest in politics or civic affairs.</p>
+  <p>By researching successful solutions, curating promising ideas and connecting them with creators, the project can draw on existing production budgets, distribution networks and creative talent. Its potential reach comes from the collective audiences of those creators.</p>
+  <p>The project would act as a catalyst. Pilot productions would demonstrate what is possible. The longer-term measure of success is what others create through the project’s research, teaching and coalition-building.</p></div></div>
+</div></div></div><div class="foot">THE SOLUTIONS MEDIA PROJECT · Independent initiative</div></div>
+<script>
+(function(){
+  var form=document.getElementById('smp-form');
+  if(!form) return;
+  var status=document.getElementById('smp-status');
+  var country=document.getElementById('smp-country');
+  var phone=document.getElementById('smp-phone');
+  country.addEventListener('change',function(){
+    phone.placeholder=country.options[country.selectedIndex].getAttribute('data-code')||'';
+  });
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var endpoint=form.getAttribute('action');
+    if(!form.reportValidity()) return;
+    if(!/^https:\/\/script\.google\.com\//.test(endpoint)){
+      status.textContent='The form is not connected yet.';
+      return;
+    }
+    var btn=form.querySelector('button[type=submit]');
+    btn.disabled=true; btn.textContent='Sending…'; status.textContent='';
+    fetch(endpoint,{method:'POST',body:new URLSearchParams(new FormData(form))})
+      .then(function(r){return r.json();})
+      .then(function(res){
+        if(!res.ok) throw new Error(res.error||'Submission failed');
+        var first=(form.elements.first_name.value||'').trim();
+        var msg=document.createElement('p');
+        msg.className='form-thanks'; msg.setAttribute('role','status'); msg.tabIndex=-1;
+        msg.textContent='Thank you'+(first?', '+first:'')+'. We’ve received your responses, and a confirmation is on its way to your inbox.';
+        form.replaceWith(msg); msg.focus();
+      })
+      .catch(function(err){
+        btn.disabled=false; btn.textContent='Send my responses';
+        status.textContent=(err&&err.message&&err.message!=='Failed to fetch'?err.message+'. ':'')+'Something went wrong. Please try again, or email andy.liebman@solutionsmediaproject.org.';
+      });
+  });
+})();
+</script>
+</body>
+</html>
