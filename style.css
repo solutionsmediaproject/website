@@ -201,3 +201,12 @@ body{margin:0}
 #top.smp .smp-form{scroll-margin-top:120px}
 #top.smp .survey-open{margin-top:10px}
 #top.smp .survey-open:hover{background:#333;color:white}
+#top.smp .turnstile-box:not(:empty){margin:0 0 16px}
+#top.smp .form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:6px}
+#top.smp .form-actions .button{margin:0;flex:none}
+#top.smp .form-privacy{font-size:15px;line-height:1.45;margin:0;flex:1 1 320px;max-width:560px}
+#top.smp .form-privacy a,#top.smp .homecredits a,#top.smp .foot a{text-decoration:underline}
+#top.smp .privacy{max-width:760px}
+#top.smp .privacy h1{font-size:clamp(34px,4vw,56px);margin:0 0 8px}
+#top.smp .privacy h2{font-size:clamp(21px,2vw,26px);margin:36px 0 6px}
+#top.smp .privacy p{font-size:18px;line-height:1.55}

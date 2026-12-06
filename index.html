@@ -108,7 +108,7 @@
     <a class="button" href="#contact">Get involved</a>
   </div>
 </div></div>
-<div class="section" id="about" style="background:#eae7df"><div class="wrap split"><h2>About the project.</h2><div><p class="lead">The Solutions Media Project is an independent initiative founded by Andy Liebman, an Emmy- and duPont-Columbia Award-winning science television filmmaker, software entrepreneur and volunteer on multiple voter engagement projects.</p><p>Over the years, his mix of experiences led him to a question that’s at the heart of this project: Can compelling stories about solutions to our most pressing problems draw people to a screen and give them a reason to participate in civic life?</p><p>Andy is committed to leading the Solutions Media Project entirely on a volunteer basis.</p><div class="homecredits">THE SOLUTIONS MEDIA PROJECT · Independent initiative</div></div></div></div>
+<div class="section" id="about" style="background:#eae7df"><div class="wrap split"><h2>About the project.</h2><div><p class="lead">The Solutions Media Project is an independent initiative founded by Andy Liebman, an Emmy- and duPont-Columbia Award-winning science television filmmaker, software entrepreneur and volunteer on multiple voter engagement projects.</p><p>Over the years, his mix of experiences led him to a question that’s at the heart of this project: Can compelling stories about solutions to our most pressing problems draw people to a screen and give them a reason to participate in civic life?</p><p>Andy is committed to leading the Solutions Media Project entirely on a volunteer basis.</p><div class="homecredits">THE SOLUTIONS MEDIA PROJECT · Independent initiative · <a href="privacy/">Privacy</a></div></div></div></div>
 <div class="section orange" id="contact"><div class="wrap split"><h2><span class="tape">America needs a different story. Help us tell it.</span></h2><div>
 <p class="lead">We’re looking for people who want to explore what media can do to help build a better future.</p>
 <ul class="invite">
@@ -116,7 +116,7 @@
   <li><strong>Are you a researcher, educator or institutional leader?</strong> Help us identify successful solutions, develop creative storytelling approaches and evaluate their impact.</li>
   <li><strong>Are you interested in supporting the initiative?</strong> Help us build the coalition and the research infrastructure behind it.</li>
 </ul><p>Tell us a little about yourself and what interests you.</p><button class="button survey-open" id="survey-open" type="button" aria-expanded="false" aria-controls="smp-form">Fill out the survey</button></div></div><div class="wrap">
-<noscript><style>#top.smp .smp-form[hidden]{display:block}#top.smp .survey-open{display:none}</style></noscript>
+<noscript><style>#top.smp .smp-form[hidden]{display:block}#top.smp .survey-open{display:none}</style><p><strong>Please turn on JavaScript to send the survey.</strong></p></noscript>
 <form class="smp-form" id="smp-form" hidden method="post" action="https://script.google.com/macros/s/AKfycbwKEw4na1KbA66wqt_FZxCEiW80Rh6Mebzu6mni73NQPCo4y_N5wQBZvTe5_FRWxhOvrg/exec" novalidate>
   <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="company_url" tabindex="-1" autocomplete="off"></label></div>
 
@@ -210,7 +210,12 @@
     </div>
   </fieldset>
 
+  <input type="hidden" name="elapsed_ms" value="">
+  <div class="turnstile-box" id="smp-turnstile"></div>
+  <div class="form-actions">
   <button class="button" type="submit">Send my responses</button>
+  <p class="form-privacy">We’ll use your answers only to follow up about the Solutions Media Project and, if you ticked the box above, to send you occasional project updates. We never sell your information. <a href="privacy/">Privacy notice</a></p>
+  </div>
   <p class="form-status" id="smp-status" role="status" aria-live="polite"></p>
 </form>
 </div>
@@ -227,8 +232,15 @@
   var form=document.getElementById('smp-form');
   if(!form) return;
   var opener=document.getElementById('survey-open');
+  var openedAt=0, tsWidget=null, tsWanted=false;
+  function renderTurnstile(){
+    if(tsWidget!==null||!window.turnstile) return;
+    tsWidget=window.turnstile.render('#smp-turnstile',{sitekey:'0x4AAAAAAGi3yjLSy5ZvwLcI',theme:'light',appearance:'interaction-only'});
+  }
+  window.smpTurnstileReady=function(){ if(tsWanted) renderTurnstile(); };
   opener.addEventListener('click',function(){
     form.hidden=false; opener.hidden=true; opener.setAttribute('aria-expanded','true');
+    openedAt=Date.now(); tsWanted=true; renderTurnstile();
     form.scrollIntoView({behavior:'smooth',block:'start'});
     form.elements.first_name.focus({preventScroll:true});
   });
@@ -246,6 +258,7 @@
       status.textContent='The form is not connected yet.';
       return;
     }
+    form.elements.elapsed_ms.value=openedAt?String(Date.now()-openedAt):'';
     var btn=form.querySelector('button[type=submit]');
     btn.disabled=true; btn.textContent='Sending…'; status.textContent='';
     fetch(endpoint,{method:'POST',body:new URLSearchParams(new FormData(form))})
@@ -260,10 +273,13 @@
       })
       .catch(function(err){
         btn.disabled=false; btn.textContent='Send my responses';
+        if(window.turnstile&&tsWidget!==null) window.turnstile.reset(tsWidget);
         status.textContent=(err&&err.message&&err.message!=='Failed to fetch'?err.message+'. ':'')+'Something went wrong. Please try again, or email andy.liebman@solutionsmediaproject.org.';
       });
   });
 })();
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=smpTurnstileReady" async defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "daeacfb1b005485fb14351058ca1f500"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
