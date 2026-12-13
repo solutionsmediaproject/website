@@ -1,0 +1,57 @@
+/* Extra rules for the v2a / v2b test versions. Loaded after ../style.css; nothing here changes the live pages. */
+
+/* Hero: one added sentence and a second, outlined button */
+#top.smp .hero-sub{font-size:clamp(18px,1.55vw,25px);line-height:1.38;margin:1.1em 0 0;max-width:27em}
+#top.smp .hero-copy .button{margin-top:1.6vw}
+#top.smp .hero-copy .button+.button{margin-left:12px}
+#top.smp .button.alt,
+#top.smp .smp-page .hero-copy a.button.alt{background:transparent;color:#101010!important;border:2px solid #101010;padding:12px 22px}
+#top.smp .button.alt:hover,
+#top.smp .smp-page .hero-copy a.button.alt:hover{background:#101010;color:#fff!important}
+
+/* Tilted headline bars, same device the live site already uses */
+#top.smp .bar{display:block;width:fit-content;padding:.2em .36em;margin:.3em 0 .6em;transform:rotate(-3deg);color:#101010}
+#top.smp .bar-cyan{background:var(--cyan)}
+#top.smp .bar-orange{background:var(--orange)}
+#top.smp .bar-yellow{background:#ffef00}
+#top.smp #possible h1.bar,#top.smp #solutions h1.bar{display:block}
+#top.smp #contact h2.bar{background:var(--orange)}
+#top.smp #plan h2.bar{margin-bottom:1em}
+
+/* Sections that reuse styles written for ids on the live pages */
+#top.smp #solutions{background:white;border-bottom:1px solid #ddd}
+#top.smp #solutions+.section{padding-top:4vw}
+#top.smp #method .flow{margin-top:3vw}
+#top.smp #premise,#top.smp #stories{border-top:1px solid #ddd}
+#top.smp #approach{background:var(--cyan)}
+#top.smp #healthcare-stories h2{color:var(--cyan)}
+#top.smp .plan-story h2.bar{transform:rotate(3deg)}
+#top.smp #normalizing .eyebrow{margin-bottom:12px}
+
+/* v2a: the break between the short version and the full case */
+#top.smp .divide{background:var(--ink);color:#fff;padding:clamp(28px,3vw,48px) 6%;text-align:center}
+#top.smp .divide p{max-width:none;margin:0;font-size:clamp(20px,1.9vw,30px)}
+
+/* v2b: step indicator and Back / Next */
+#top.smp .stepper{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:12px 5%;border-bottom:1px solid #ddd;background:#fff}
+#top.smp .stepper ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+#top.smp .stepper .step-label{font-weight:700;font-size:15px}
+#top.smp .stepper a{display:grid;place-items:center;width:34px;height:34px;border:1.5px solid #101010;font-weight:700;font-size:14px;text-decoration:none}
+#top.smp .stepper a:hover{background:var(--cyan)}
+#top.smp .stepper a[aria-current=step]{background:#101010;color:#fff!important}
+#top.smp .pager{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:clamp(28px,3vw,48px) 6%;border-top:1px solid #ddd;background:#fff}
+#top.smp .pager .button{margin:0}
+#top.smp .pager-note{font-weight:700}
+@media(max-width:800px){
+ #top.smp .hero-copy .button+.button{margin-left:0;margin-top:12px}
+ #top.smp .stepper a{width:30px;height:30px}
+ #top.smp .bar{transform:rotate(-2deg)}
+}
+
+/* The section 2 headline is long; keep it readable in the wide display font */
+#top.smp h1.bar.long{font-size:clamp(21px,2.4vw,40px)}
+
+@media(max-width:670px){
+ #top.smp .hero-copy .button{display:block;width:fit-content}
+ #top.smp .hero-copy .button+.button{margin-top:12px}
+}
