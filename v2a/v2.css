@@ -48,8 +48,14 @@
  #top.smp .bar{transform:rotate(-2deg)}
 }
 
-/* The section 2 headline is long; keep it readable in the wide display font */
-#top.smp h1.bar.long{font-size:clamp(21px,2.4vw,40px)}
+/* Fourth example card mirrors the second (image on the right, orange label) */
+#top.smp .card:nth-child(4) img{grid-area:1/2;height:clamp(300px,28vw,460px);clip-path:polygon(min(3.25vw,54px) 0,100% 0,100% 100%,0 100%)}
+#top.smp .card:nth-child(4) .card-copy{grid-area:1/1}
+#top.smp .card:nth-child(4) .eyebrow{background:var(--orange)}
+@media(max-width:800px){
+ #top.smp .card:nth-child(4){display:flex;flex-direction:column;gap:24px;align-items:stretch;margin-top:48px}
+ #top.smp .card:nth-child(4) img{height:65vw;max-height:420px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+}
 
 @media(max-width:670px){
  #top.smp .hero-copy .button{display:block;width:fit-content}
