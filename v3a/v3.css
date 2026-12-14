@@ -72,3 +72,4 @@
  #top.smp .hero-copy .button{display:block;width:fit-content}
  #top.smp .hero-copy .button+.button{margin-top:12px}
 }
+#top.smp .eyebrow + .cards{margin-top:0}
