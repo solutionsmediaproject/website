@@ -76,3 +76,11 @@
 #top.smp .back-link{margin-top:48px;font-weight:bold}
 #top.smp .eyebrow.tight{margin-bottom:0}
 #top.smp .eyebrow.tight + .cards > .card:first-child{margin-top:20px}
+
+/* Six menu items wrap as two tidy rows of three instead of five-plus-one (v3a only) */
+@media (max-width:550px),(min-width:951px) and (max-width:1045px){
+#top.smp.v3a .mast .links{display:grid;grid-template-columns:repeat(3,max-content);column-gap:26px;row-gap:12px;justify-content:start}
+}
+@media (max-width:550px){
+#top.smp.v3a .mast .links{width:100%;grid-template-columns:repeat(3,1fr);column-gap:10px;padding-top:12px;border-top:1px solid #ddd;margin-top:4px}
+}
