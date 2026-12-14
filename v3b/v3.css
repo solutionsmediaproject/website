@@ -22,7 +22,7 @@
 #top.smp #solutions{background:white;border-bottom:1px solid #ddd}
 #top.smp #solutions+.section{padding-top:4vw}
 #top.smp #method .flow{margin-top:3vw}
-#top.smp #premise,#top.smp #stories{border-top:1px solid #ddd}
+#top.smp #premise,#top.smp #participation,#top.smp #stories{border-top:1px solid #ddd}
 #top.smp #approach{background:var(--cyan)}
 #top.smp #healthcare-stories h2{color:var(--cyan)}
 #top.smp .plan-story h2.bar{transform:rotate(3deg)}
