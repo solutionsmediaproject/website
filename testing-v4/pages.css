@@ -102,6 +102,7 @@
 #top.smp .aside-box p:last-child{margin-bottom:0}
 #top.smp .aside-box a{font-weight:700}
 #top.smp .sub-line span{display:block}
+#top.smp .sub-line.mid{margin:26px 0 18px}
 
 /* More Solutions page: no "More solutions" label; tighter gap under the opening paragraph */
 #top.smp #page-more-solutions #more-solutions{padding-bottom:clamp(24px,2.2vw,32px)}
